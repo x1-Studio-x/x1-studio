@@ -106,7 +106,7 @@ All images are real screenshots and exports of X1 Studio V0.126.7.
 
 ### Author
 
-x1 · [X: @lincoln6e1](https://x.com/lincoln6e1)
+x1 · [X: @X1_Studio](https://x.com/X1_Studio)
 
 ### License
 
@@ -170,7 +170,7 @@ To be decided by the author.
 
 ### 作者
 
-x1 · [X: @lincoln6e1](https://x.com/lincoln6e1)
+x1 · [X: @X1_Studio](https://x.com/X1_Studio)
 
 ### 授權
 
@@ -234,7 +234,7 @@ Google Chrome で動作確認済み。
 
 ### 作者
 
-x1 · [X: @lincoln6e1](https://x.com/lincoln6e1)
+x1 · [X: @X1_Studio](https://x.com/X1_Studio)
 
 ### ライセンス
 
