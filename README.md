@@ -2,7 +2,7 @@
 
 **[English](#english)** · **[中文](#中文)** · **[日本語](#日本語)**
 
-![X1 Studio overview](docs/overview.png)
+![X1 Studio overview](overview.png)
 
 ---
 
@@ -62,47 +62,47 @@ The version number V0.126.7 represents 1,267 rounds of changes, debugging and te
 
 All images are real screenshots and exports of X1 Studio V0.126.7.
 
-![Introduction in English, Chinese and Japanese](docs/intro-3lang.png)
+![Introduction in English, Chinese and Japanese](intro-3lang.png)
 
 **01 Free edges**
 
-![Free edges](docs/card-01.png)
+![Free edges](card-01.png)
 
 **02 Zero-border clean edges**
 
-![Zero-border clean edges](docs/card-02.png)
+![Zero-border clean edges](card-02.png)
 
 **03 Lines & screentones**
 
-![Lines & screentones](docs/card-03.png)
+![Lines & screentones](card-03.png)
 
 **04 Motion effects**
 
-![Motion effects](docs/card-04.png)
+![Motion effects](card-04.png)
 
 **05 Local recolor**
 
-![Local recolor](docs/card-05.png)
+![Local recolor](card-05.png)
 
 **06 SVG & custom fonts**
 
-![SVG & custom fonts](docs/card-06.png)
+![SVG & custom fonts](card-06.png)
 
 **07 Mosaic & blur**
 
-![Mosaic & blur](docs/card-07.png)
+![Mosaic & blur](card-07.png)
 
 **08 Text & speech bubbles**
 
-![Text & speech bubbles](docs/card-08.png)
+![Text & speech bubbles](card-08.png)
 
 **09 Layer control**
 
-![Layer control](docs/card-09.png)
+![Layer control](card-09.png)
 
 **10 Pages & export**
 
-![Pages & export](docs/card-10.png)
+![Pages & export](card-10.png)
 
 ### Author
 
